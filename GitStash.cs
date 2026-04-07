@@ -9,5 +9,6 @@ namespace GitTest.GitTest
     internal class GitStash
     {
         public string stash1;
+        public string stash2;
     }
 }
