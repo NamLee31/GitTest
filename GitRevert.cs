@@ -8,5 +8,6 @@ namespace GitTest.GitTest
 {
     internal class GitRevert
     {
+        public int rev1;
     }
 }
