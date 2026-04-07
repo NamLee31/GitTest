@@ -9,5 +9,6 @@ namespace GitTest.GitTest
     internal class GitReset
     {
         public string test1;
+        public string test2;
     }
 }
